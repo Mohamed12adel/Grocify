@@ -41,7 +41,7 @@
 }
 
 .title span {
-  color: rgb(255, 188, 64);
+  color: rgb(255, 106, 0);
 }
 
 .search-bar-container {
@@ -65,7 +65,7 @@
   background-color: rgb(255, 119, 15);
   border: none;
   position: absolute;
-  right: 192px;
-  top: 25px;
+  right: 5px;
+  top: 5px;
   cursor: pointer;
 }

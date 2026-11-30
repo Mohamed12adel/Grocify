@@ -1,0 +1,62 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+p {
+  margin: 0;
+}
+
+.first-section {
+  display: flex;
+  padding-right: 100px;
+  padding-left: 100px;
+  gap: 100px;
+  margin-top: 30px;
+}
+
+.vegetables {
+  width: 600px;
+  height: 570px;
+}
+
+.text-container {
+  margin-top: 70px;
+}
+
+.text-1 {
+  background-color: blanchedalmond;
+  width: fit-content;
+  padding: 10px;
+  border-radius: 20px;
+  margin-bottom: 45px;
+}
+
+.text-2,
+.text-4,
+.text-3 {
+  line-height: 0.1px;
+  font-weight: bolder;
+  font-size: 70px;
+  height: 70px;
+  width: 600px;
+}
+
+.text-3 span {
+  color: rgb(255, 106, 0);
+}
+
+.text-5 {
+  width: 485px;
+  color: rgb(134, 127, 127);
+  margin-bottom: 40px;
+}
+
+.shop-button {
+  background-color: rgb(255, 106, 0);
+  padding: 15px 30px;
+  border-radius: 10px;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
