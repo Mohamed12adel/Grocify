@@ -16,8 +16,10 @@ p {
 }
 
 .vegetables {
-  width: 600px;
-  height: 570px;
+  width: 100%;
+  max-width: 600px;
+  max-height: 570px;
+  height: 100%;
 }
 
 .text-container {
@@ -43,7 +45,7 @@ p {
 }
 
 .text-3 span {
-  color: rgb(255, 106, 0);
+  color: #ff7a00;
 }
 
 .text-5 {
@@ -53,7 +55,7 @@ p {
 }
 
 .shop-button {
-  background-color: rgb(255, 106, 0);
+  background-color: #ff7a00;
   padding: 15px 30px;
   border-radius: 10px;
   border: none;
