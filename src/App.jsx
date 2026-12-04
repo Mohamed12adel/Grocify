@@ -1,11 +1,39 @@
+import { Route, Routes } from "react-router-dom";
 import "./App.css";
-import { MainPage } from "./pages/mainPage";
+import { MainPage } from "./pages/MainPage/mainPage";
+import { FruitsPage } from "./pages/FruitsPage/fruitsPage";
+import { DairyPage } from "./pages/DairyPage/dairyPage";
+import { SeafoodPage } from "./pages/SeafoodPage/seafoodPage";
 
 function App() {
   return (
-    <div>
-      <MainPage />
-    </div>
+    <Routes>
+      <Route path="/" element={<MainPage />} />
+      <Route
+        path="/fruits"
+        element={
+          <FruitsPage
+            image={"./fruits-banner.jpg"}
+            title={"Fruits & Veggies"}
+          />
+        }
+      />
+      <Route
+        path="/dairy"
+        element={
+          <DairyPage image={"./dairy-banner.jpg"} title={"Dairy & Eggs"} />
+        }
+      />
+      <Route
+        path="/seafood"
+        element={
+          <SeafoodPage
+            image={"./seafood-banner.jpg"}
+            title={"Meat & SeaFood"}
+          />
+        }
+      />
+    </Routes>
   );
 }
 

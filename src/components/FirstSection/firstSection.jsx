@@ -17,7 +17,7 @@ export function FirstSection() {
         <button className="shop-button">Shop Now</button>
       </div>
       <div>
-        <img src="../../public/grocery.png" alt="" className="vegetables" />
+        <img src="/grocery.png" alt="" className="vegetables" />
       </div>
     </div>
   );

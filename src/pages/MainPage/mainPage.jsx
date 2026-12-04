@@ -1,6 +1,6 @@
-import { FirstSection } from "../components/firstSection";
-import { NavBar } from "../components/navbar";
-import { SecondSection } from "../components/secondSection";
+import { FirstSection } from "../../components/FirstSection/firstSection";
+import { NavBar } from "../../components/NavBar/navbar";
+import { SecondSection } from "../../components/SecondSection/secondSection";
 import "./mainPage.css";
 
 export function MainPage() {

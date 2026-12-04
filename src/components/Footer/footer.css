@@ -1,0 +1,44 @@
+.footer-container {
+  padding: 50px 100px;
+  display: grid;
+  grid-template-columns: 300px 100px 100px 240px;
+  column-gap: 180px;
+  background-color: #f4f4f4;
+  margin-top: 80px;
+}
+
+.first-column h1 span {
+  color: #ff7a00;
+}
+
+.first-column h5,
+.second-column h5,
+.third-column h5,
+.fourth-column h5 {
+  color: #555;
+  font-weight: normal;
+}
+
+.input-container {
+  position: relative;
+  width: 200px;
+}
+
+.enter-email-input {
+  width: 100%;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  color: #555;
+}
+
+.enter-email-button {
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+  background-color: #ff7a00;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}

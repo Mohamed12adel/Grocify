@@ -1,0 +1,8 @@
+.fruits-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  padding-top: 100px;
+  padding-left: 100px;
+  padding-right: 100px;
+}
