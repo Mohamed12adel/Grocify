@@ -13,6 +13,7 @@ export function SecondSection({ categoryData }) {
         {categoryData.map((el) => {
           return (
             <CategoryComponent
+              id={el.id}
               categoryImage={el.image}
               title={el.title}
               description={el.description}

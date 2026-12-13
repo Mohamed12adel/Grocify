@@ -74,3 +74,17 @@
   text-decoration: none;
   cursor: pointer;
 }
+
+.home,
+.about-us,
+.process,
+.contact-us {
+  cursor: pointer;
+}
+
+.home:hover,
+.about-us:hover,
+.process:hover,
+.contact-us:hover {
+  color: #ff7a00;
+}

@@ -2,7 +2,9 @@ import { DiscountSection } from "../../components/discountSection/discount";
 import { FirstSection } from "../../components/FirstSection/firstSection";
 import { Footer } from "../../components/Footer/footer";
 import { NavBar } from "../../components/NavBar/navbar";
+import { ProcessSection } from "../../components/processSection/processes";
 import { ProductsScetion } from "../../components/productsSection/productsSection";
+import { ReviewsSection } from "../../components/reviewSection/reviews";
 import { SecondSection } from "../../components/SecondSection/secondSection";
 import { ThirdSection } from "../../components/ThirdSection/thirdSection";
 import "./mainPage.css";
@@ -10,18 +12,21 @@ import "./mainPage.css";
 export function MainPage() {
   const categoryData = [
     {
+      id: 1,
       image: "/fruits-and-veggies.png",
       title: "Fruits & Veggies",
       description:
         "Fresh, organic produce sourced daily from local farms. Explore a wide range of seasonal fruits and crisp vegetables.",
     },
     {
+      id: 2,
       image: "/dairy-and-eggs.png",
       title: "Dairy & Eggs",
       description:
         "Wholesome dairy products and free-range eggs, From creamy milk and yogurt to artisanal cheeses.",
     },
     {
+      id: 3,
       image: "/meat-and-seafood.png",
       title: "Meat & SeaFood",
       description:
@@ -213,6 +218,8 @@ export function MainPage() {
       <ThirdSection />
       <ProductsScetion productsData={productsData} />
       <DiscountSection />
+      <ProcessSection />
+      <ReviewsSection />
       <Footer />
     </div>
   );
