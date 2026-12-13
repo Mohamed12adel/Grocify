@@ -1,13 +1,16 @@
 import { Heart, ShoppingBag } from "lucide-react";
 import "./navBar.css";
+import { Link } from "react-router";
 
 export function NavBar() {
   return (
     <div className="header">
       <div className="left-header">
-        <div className="title">
-          Gr<span>O</span>cify
-        </div>
+        <Link to="/" className="my-link">
+          <div className="title">
+            Gr<span>O</span>cify
+          </div>
+        </Link>
       </div>
       <div className="middle-header">
         <div className="home">Home</div>

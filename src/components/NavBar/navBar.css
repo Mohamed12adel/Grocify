@@ -69,3 +69,8 @@
   top: 5px;
   cursor: pointer;
 }
+
+.my-link {
+  text-decoration: none;
+  cursor: pointer;
+}

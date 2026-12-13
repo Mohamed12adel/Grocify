@@ -4,6 +4,7 @@ import { MainPage } from "./pages/MainPage/mainPage";
 import { FruitsPage } from "./pages/FruitsPage/fruitsPage";
 import { DairyPage } from "./pages/DairyPage/dairyPage";
 import { SeafoodPage } from "./pages/SeafoodPage/seafoodPage";
+import { AllProductsPage } from "./pages/AllProductsPage/allProductsPage";
 
 function App() {
   return (
@@ -31,6 +32,12 @@ function App() {
             image={"./seafood-banner.jpg"}
             title={"Meat & SeaFood"}
           />
+        }
+      />
+      <Route
+        path="/allproducts"
+        element={
+          <AllProductsPage image={"./all-banner.jpg"} title={"All Products"} />
         }
       />
     </Routes>

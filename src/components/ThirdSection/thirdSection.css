@@ -1,0 +1,53 @@
+.third-section-container {
+  padding: 100px 100px;
+}
+
+.title-container {
+  text-align: center;
+}
+
+.third-section-title span {
+  color: #ff7a00;
+}
+
+.third-section-title {
+  margin-bottom: 40px;
+  position: relative;
+  display: inline-block;
+  padding-bottom: 12px;
+  font-weight: bolder;
+  font-size: xxx-large;
+}
+
+.third-section-title::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 40%;
+  height: 3px;
+  background-color: #ff7a00;
+}
+
+.values-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 30px;
+  align-items: center;
+}
+
+.full-vegetables-image {
+  width: 100%;
+  object-fit: contain;
+}
+
+.left-features,
+.right-features {
+  display: flex;
+  flex-direction: column;
+  gap: 250px;
+}
+
+.right-features .value-feature {
+  flex-direction: row-reverse;
+}
