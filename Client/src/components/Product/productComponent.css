@@ -1,0 +1,64 @@
+.fruit-container {
+  display: grid;
+  grid-template-rows: 250px 1fr;
+  position: relative;
+  background-color: #f4f4f4;
+  border-radius: 5px;
+}
+
+.fruit-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.favorite-icon {
+  position: absolute;
+  top: 13px;
+  left: 17px;
+  cursor: pointer;
+}
+
+.add-button {
+  position: absolute;
+  top: 13px;
+  right: 17px;
+  padding: 1px 10px;
+  color: white;
+  background-color: #ff7a00;
+  border: none;
+  border-radius: 5px;
+  font-size: x-large;
+  font-weight: bolder;
+  cursor: pointer;
+}
+
+.fruit-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.shop-now-button {
+  margin-top: auto;
+  color: white;
+  background-color: #ff7a00;
+  border: none;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  padding: 10px 30px;
+  cursor: pointer;
+}
+
+.fruit-price {
+  margin-bottom: 13px;
+  font-weight: bolder;
+  font-size: large;
+}
+
+@media (max-width: 768px) {
+  .fruit-container {
+    grid-template-rows: 210px 1fr;
+  }
+}
