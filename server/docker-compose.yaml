@@ -1,0 +1,13 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: grocify_db
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: 123456
+      POSTGRES_DB: my_database
+    ports:
+      - "5433:5432"
+    volumes:
+      - ./db_data/pg_data:/var/lib/postgresql/data
+      - ./db_data/tables.sql:/docker-entrypoint-initdb.d/tables.sql

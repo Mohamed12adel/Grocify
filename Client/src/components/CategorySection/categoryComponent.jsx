@@ -2,9 +2,9 @@ import { useNavigate } from "react-router";
 import "./categoryComponent.css";
 
 const categories = {
-  1: "/fruits",
-  2: "/dairy",
-  3: "/seafood",
+  3: "/fruits",
+  4: "/dairy",
+  5: "/seafood",
 };
 
 export function CategoryComponent({ id, categoryImage, title, description }) {

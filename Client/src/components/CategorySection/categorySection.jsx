@@ -1,7 +1,10 @@
+import { useContext } from "react";
 import { CategoryComponent } from "./categoryComponent";
 import "./categorySection.css";
+import { CategoryContext } from "../../context/Context";
 
-export function CategorySection({ categoryData }) {
+export function CategorySection() {
+  const categoryData = useContext(CategoryContext);
   return (
     <div className="second-section">
       <div className="second-section-title-container">
@@ -15,7 +18,7 @@ export function CategorySection({ categoryData }) {
             <CategoryComponent
               id={el.id}
               categoryImage={el.image}
-              title={el.title}
+              title={el.name}
               description={el.description}
             />
           );

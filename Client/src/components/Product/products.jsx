@@ -6,12 +6,7 @@ export function Products({ productsData }) {
     <div className="fruits-container">
       {productsData.map((el) => {
         return (
-          <ProductComponent
-            key={`${el.title}-${el.price}`}
-            image={el.image}
-            title={el.title}
-            price={el.price}
-          />
+          <ProductComponent image={el.image} title={el.name} price={el.price} />
         );
       })}
     </div>
