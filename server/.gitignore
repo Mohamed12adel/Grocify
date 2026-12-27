@@ -1,3 +1,4 @@
 node_modules
 /db_data/pg_data/
 .env
+backup.sql
