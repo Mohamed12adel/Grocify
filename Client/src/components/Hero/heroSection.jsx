@@ -17,7 +17,7 @@ export function HeroSection() {
         <button className="shop-button">Shop Now</button>
       </div>
       <div>
-        <img src="/grocery.png" alt="" className="vegetables" />
+        <img src="/grocery.webp" alt="" className="vegetables" />
       </div>
     </div>
   );

@@ -40,7 +40,7 @@ function App() {
             path="/fruits"
             element={
               <FruitsPage
-                image={"./fruits-banner.jpg"}
+                image={"./fruits-banner.webp"}
                 title={"Fruits & Veggies"}
               />
             }
@@ -48,14 +48,14 @@ function App() {
           <Route
             path="/dairy"
             element={
-              <DairyPage image={"./dairy-banner.jpg"} title={"Dairy & Eggs"} />
+              <DairyPage image={"./dairy-banner.webp"} title={"Dairy & Eggs"} />
             }
           />
           <Route
             path="/seafood"
             element={
               <SeafoodPage
-                image={"./seafood-banner.jpg"}
+                image={"./seafood-banner.webp"}
                 title={"Meat & SeaFood"}
               />
             }

@@ -12,7 +12,7 @@ export function ReviewComponent({
     <div className="review-container">
       <div className="customer-info">
         <div>
-          <img className="customer-image" src={customerImage} />
+          <img className="customer-image" src={customerImage} loading="lazy" />
         </div>
         <div>
           <h2 className="customer-name">{customerName}</h2>

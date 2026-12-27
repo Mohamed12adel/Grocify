@@ -30,7 +30,8 @@ export function ValueSection() {
         <div className="vegetables-image-container">
           <img
             className="full-vegetables-image"
-            src="./basket-full-vegetables.png"
+            src="./basket-full-vegetables.webp"
+            loading="lazy"
           />
         </div>
         <div className="right-features">

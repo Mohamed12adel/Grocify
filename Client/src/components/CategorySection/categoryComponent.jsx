@@ -17,7 +17,7 @@ export function CategoryComponent({ id, categoryImage, title, description }) {
   return (
     <div className="category">
       <div>
-        <img src={categoryImage} alt="" className="image" />
+        <img src={categoryImage} alt="" className="image" loading="lazy" />
       </div>
       <div className="category-info">
         <p className="category-title">{title}</p>

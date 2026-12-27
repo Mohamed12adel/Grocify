@@ -5,7 +5,7 @@ export function ProductComponent({ image, title, price }) {
   return (
     <div className="fruit-container">
       <div className="fruit-image-container">
-        <img className="fruit-image" src={image} alt={title} />
+        <img className="fruit-image" src={image} alt={title} loading="lazy" />
         <div className="favorite-icon">
           <Heart />
         </div>

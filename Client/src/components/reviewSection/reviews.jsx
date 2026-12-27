@@ -8,7 +8,7 @@ const VISIBLE = 3;
 export function ReviewsSection() {
   const customers = [
     {
-      customerImage: "./customer1.jpg",
+      customerImage: "./customer1.webp",
       customerName: "Emily Johnson",
       customerTitle: "Food Blogger",
       starsNumber: 3,
@@ -16,7 +16,7 @@ export function ReviewsSection() {
         "FreshBasket is my go-to store for all grocery needs. Their produce is always fresh, and the delivery is super fast. I love the user-friendly interface and variety of organic options!",
     },
     {
-      customerImage: "./customer2.jpg",
+      customerImage: "./customer2.webp",
       customerName: "David Smith",
       customerTitle: "Chef",
       starsNumber: 4,
@@ -24,7 +24,7 @@ export function ReviewsSection() {
         "As a chef, quality ingredients are everything. FreshBasket consistently delivers the best vegetables, herbs, and pantry staples. Highly recommended!",
     },
     {
-      customerImage: "./customer3.jpg",
+      customerImage: "./customer3.webp",
       customerName: "Alya Zahra",
       customerTitle: "Model",
       starsNumber: 3,
@@ -32,7 +32,7 @@ export function ReviewsSection() {
         "Shopping online with FreshBasket has saved me so much time. I trust them for my family weekly groceries—always fresh, affordable, and reliable.",
     },
     {
-      customerImage: "./customer4.jpg",
+      customerImage: "./customer4.webp",
       customerName: "Carlos Mendes",
       customerTitle: "Fitness Coach",
       starsNumber: 5,
@@ -40,7 +40,7 @@ export function ReviewsSection() {
         "I appreciate the selection of healthy foods and clean-label products. FreshBasket has been a great partner in my wellness journey!",
     },
     {
-      customerImage: "./customer5.jpg",
+      customerImage: "./customer5.webp",
       customerName: "Natcha Phongchai",
       customerTitle: "Nutritionist",
       starsNumber: 3,

@@ -16,7 +16,7 @@ export function DiscountSection() {
         <button className="get-discount-button">Get a Discount</button>
       </div>
       <div className="fresh-fruits-banner-container">
-        <img className="fresh-fruits-banner" src="./fresh-fruits.png" />
+        <img className="fresh-fruits-banner" src="./fresh-fruits.webp" loading="lazy" />
       </div>
     </div>
   );
