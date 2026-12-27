@@ -1,7 +1,7 @@
 import { useContext } from "react";
 import { Banner } from "../../components/Banner/banner";
 import { Footer } from "../../components/Footer/footer";
-import { NavBar } from "../../components/NavBar/navbar";
+import { NavBar } from "../../components/NavBar/navBar";
 import { Products } from "../../components/Product/products";
 import { ProductContext } from "../../context/Context";
 import "./allProductsPage.css";
